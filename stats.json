@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T13:43:28Z",
+  "generated_at": "2026-12-25T13:36:56Z",
   "modrinth": {
-    "downloads": 2317832,
+    "downloads": 2319739,
     "projects": 10,
-    "followers": 1852
+    "followers": 1854
   },
   "fortnite": {
-    "plays_7d": 895,
-    "hours_7d": 341,
-    "peak_ccu": 28,
+    "plays_7d": 798,
+    "hours_7d": 292,
+    "peak_ccu": 20,
     "active_islands": 2,
-    "followers": 1359,
-    "favorites": 647866
+    "followers": 1365,
+    "favorites": 647873
   }
 }
